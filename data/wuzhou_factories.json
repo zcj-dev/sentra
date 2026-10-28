@@ -5,7 +5,8 @@
     "collected_at": "2026-10-19",
     "updated_at": "2026-10-29",
     "note": "面试时间/薪资政策随旺淡季变动，调用方应告知用户「数据截至 2026-10-19」",
-    "factory_count": 14
+    "factory_count": 13,
+    "factory_count_note": "原始广告 14 条中第 14 条为第 1 条（苍梧动漫厂）重复，已合并去重；实际独立工厂 13 家"
   },
   "factories": [
     {
