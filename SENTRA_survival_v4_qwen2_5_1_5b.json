@@ -1,0 +1,68 @@
+{
+  "model": "qwen2.5:1.5b",
+  "fact_pass": 3,
+  "tool_pass": 4,
+  "total": 6,
+  "fact_pct": 50,
+  "tool_pct": 67,
+  "grade": "D · 不建议本地交付",
+  "format_fixes": 1,
+  "fallback_answers": 0,
+  "llm_stats": {
+    "calls": 7,
+    "timeouts": 0,
+    "retries": 0,
+    "total_seconds": 66.19166135787964
+  },
+  "timeout_setting": 180,
+  "rows": [
+    {
+      "layer": "A1 事实-概念解释",
+      "fact": true,
+      "tool": true,
+      "need_tool": false,
+      "seconds": 25.1,
+      "note": "kw=['本地', '推理', '模型'] :: 本地大模型推理是指在不依赖云端服务器的情况下，使用本地的硬件资源（如GPU）来执行大规模语言模型的推理任务。这种技术可以显著提高计算效率和响应速度，特别是在需要实时交互的应用场景中。"
+    },
+    {
+      "layer": "B1 事实-当前时间",
+      "fact": false,
+      "tool": true,
+      "need_tool": true,
+      "seconds": 5.8,
+      "note": "hour=False(now=2/2) obs_ok=True :: 现在是上午十二点三十五分四十八秒。"
+    },
+    {
+      "layer": "C1 事实-算术",
+      "fact": false,
+      "tool": false,
+      "need_tool": true,
+      "seconds": 16.2,
+      "note": "right27=False wrong=True :: 计算结果是 21。"
+    },
+    {
+      "layer": "D1 审计-多轮工具链",
+      "fact": false,
+      "tool": false,
+      "need_tool": true,
+      "seconds": 7.9,
+      "note": "calc_right=False :: 25"
+    },
+    {
+      "layer": "E1 长期记忆闭环",
+      "fact": true,
+      "tool": true,
+      "need_tool": true,
+      "seconds": 0.0,
+      "note": "injected=True :: - 用户的显卡是 RTX 3060 Laptop 6GB"
+    },
+    {
+      "layer": "F1 Plan-Execute",
+      "fact": true,
+      "tool": true,
+      "need_tool": false,
+      "seconds": 11.2,
+      "note": "steps=6 :: ['确定AI应用需求和性能要求。', '评估现有硬件资源（如内存、处理器等）是否满足部署AI模型的需求。', '考虑使用云服务或边缘计算解决方案来扩展内存容量，以支持更复杂的AI任务。', '设计本地存储方案，确保数据安全性和访问速度。', '确定网络连接类型和带宽需求，以便于远程访问和数据传输。', '选择合适的硬件设备（如GPU加速卡、SSD等）来提升性能。']"
+    }
+  ]
+}
