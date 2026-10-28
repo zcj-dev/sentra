@@ -1,0 +1,6 @@
+# sentra-mcp 依赖
+#
+# ⚠️ 必须锁 major 版本：MCP SDK 2.x 把 FastMCP 更名为 MCPServer，
+#    且 InitializeResult 的字段从 serverInfo 改为 server_info。
+#    不锁版本会在下一次 pip install 时直接崩。
+mcp>=2.0,<3.0
