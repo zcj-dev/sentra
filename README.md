@@ -1,5 +1,10 @@
 # SENTRA · 端侧智能体运行时
 
+[![CI](https://github.com/zcj-dev/sentra/actions/workflows/ci.yml/badge.svg)](https://github.com/zcj-dev/sentra/actions/workflows/ci.yml)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+![deps](https://img.shields.io/badge/deps-requests%20%2B%20dotenv-lightgrey)
+
 > 给 AI 装上「手」和「记忆」—— 不是给人用的聊天框，是给 agent 调用的运行时。
 
 SENTRA 是一个**从零手写**的智能体运行时：ReAct 循环引擎 + 三层记忆 + 任务规划反思，端侧 CPU 可跑，执行过程**全程可审计**。
@@ -179,6 +184,18 @@ SENTRA 的三层供给形态：
 
 **关键结论**：小模型在端侧会"自信地编答案"而不调工具 —— **事实正确性（F）与工具调用率（T）必须拆成两个独立轴判定**。
 场景型交付要求 F 正确；审计型交付要求 F 和 T 都要。这正是 trace 存在的理由。
+
+---
+
+## Tests
+
+```bash
+python -m unittest discover -s tests -p "test_sidecar.py" -v
+```
+
+Offline: the LLM is a scripted fake, so it runs without Ollama or an API key. Covers the adaptive
+timeout tiers, the arithmetic auto-policy, placeholder detection (allowlist + `[1]` references),
+and the auditable trace (tool calls, `kind=final`, Action-over-Final priority, stuck-loop breaker).
 
 ---
 

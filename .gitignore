@@ -1,14 +1,16 @@
-# ===== 敏感信息：真实密钥绝不提交 =====
+# ===== 密钥：真实值绝不提交 =====
 .env
+.env.local
 
 # ===== 运行时生成的文件 =====
 memory.json
 sentra.log
+alita.log
 __pycache__/
 *.py[cod]
 *.pyo
 
-# ===== Python 虚拟环境 =====
+# ===== 虚拟环境 =====
 .venv/
 venv/
 env/
