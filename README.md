@@ -1,5 +1,6 @@
 # SENTRA · 端侧智能体运行时
 
+[![GitHub release](https://img.shields.io/github/v/release/zcj-dev/sentra)](https://github.com/zcj-dev/sentra/releases)
 [![CI](https://github.com/zcj-dev/sentra/actions/workflows/ci.yml/badge.svg)](https://github.com/zcj-dev/sentra/actions/workflows/ci.yml)
 [![Secret Scan](https://github.com/zcj-dev/sentra/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/zcj-dev/sentra/actions/workflows/secret-scan.yml)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
