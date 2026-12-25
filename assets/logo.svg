@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+
+  <!-- Agent core -->
+  <circle cx="256" cy="200" r="44" fill="url(#accent)"/>
+  <circle cx="256" cy="200" r="28" fill="none" stroke="#ffffff" stroke-width="3"/>
+
+  <!-- Tool nodes -->
+  <circle cx="140" cy="330" r="22" fill="url(#accent)"/>
+  <circle cx="256" cy="330" r="22" fill="url(#accent)"/>
+  <circle cx="372" cy="330" r="22" fill="url(#accent)"/>
+
+  <!-- Traces -->
+  <path d="M 256 244 L 256 308 M 140 330 L 234 330 M 278 330 L 350 330" stroke="#cbd5e1" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Client -->
+  <rect x="340" y="400" width="48" height="30" rx="6" fill="#e2e8f0"/>
+
+  <!-- Sparkles -->
+  <path d="M 110 110 L 126 126 M 386 386 L 370 370 M 110 386 L 126 370 M 386 110 L 370 126" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+</svg>

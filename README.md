@@ -1,11 +1,17 @@
+<div align="center">
+
 # SENTRA · 端侧智能体运行时
 
 [![GitHub release](https://img.shields.io/github/v/release/zcj-dev/sentra)](https://github.com/zcj-dev/sentra/releases)
-[![CI](https://github.com/zcj-dev/sentra/actions/workflows/ci.yml/badge.svg)](https://github.com/zcj-dev/sentra/actions/workflows/ci.yml)
-[![Secret Scan](https://github.com/zcj-dev/sentra/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/zcj-dev/sentra/actions/workflows/secret-scan.yml)
-![python](https://img.shields.io/badge/python-3.10%2B-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
-![deps](https://img.shields.io/badge/deps-requests%20%2B%20dotenv-lightgrey)
+[![CI](https://img.shields.io/github/actions/workflow/status/zcj-dev/sentra/ci.yml)](https://github.com/zcj-dev/sentra/actions/workflows/ci.yml)
+[![Secret Scan](https://img.shields.io/github/actions/workflow/status/zcj-dev/sentra/secret-scan.yml)](https://github.com/zcj-dev/sentra/actions/workflows/secret-scan.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Deps](https://img.shields.io/badge/deps-requests%20%2B%20dotenv-lightgrey)
+
+</div>
+
+---
 
 > 给 AI 装上「手」和「记忆」—— 不是给人用的聊天框，是给 agent 调用的运行时。
 
@@ -198,6 +204,27 @@ python -m unittest discover -s tests -p "test_sidecar.py" -v
 Offline: the LLM is a scripted fake, so it runs without Ollama or an API key. Covers the adaptive
 timeout tiers, the arithmetic auto-policy, placeholder detection (allowlist + `[1]` references),
 and the auditable trace (tool calls, `kind=final`, Action-over-Final priority, stuck-loop breaker).
+
+---
+
+## 🤝 贡献
+
+欢迎提交 Issue 和 Pull Request。请先阅读 [**CONTRIBUTING.md**](./CONTRIBUTING.md) 了解贡献流程、提交规范与许可证说明。
+
+本项目遵循 [**Contributor Covenant 行为准则**](./CODE_OF_CONDUCT.md)，参与即表示同意遵守。
+
+---
+
+## 📬 联系
+
+- Mail: `jzc181068@gmail.com`
+- Issue 和 PR: [github.com/zcj-dev/sentra](https://github.com/zcj-dev/sentra)
+
+---
+
+## 📄 许可证
+
+本项目基于 [MIT 许可证](./LICENSE) 开源。
 
 ---
 

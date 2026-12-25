@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/zcj-dev/sentra/discussions
+    about: Ask questions and share ideas here.
+  - name: Email
+    url: mailto:jzc181068@gmail.com
+    about: For private or sensitive inquiries.
